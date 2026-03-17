@@ -1,6 +1,9 @@
 {
   "home": {
     "title": "Benvenuto",
-    "description": "Boilerplate Next.js con opinioni definite"
+    "description": "Boilerplate opinionato in Next.js"
+  },
+  "navbar": {
+    "language": "Lingua"
   }
 }
