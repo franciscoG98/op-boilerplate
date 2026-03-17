@@ -2,5 +2,8 @@
   "home": {
     "title": "Welcome",
     "description": "Opinionated Next.js boilerplate"
+  },
+  "navbar": {
+    "language": "Language"
   }
 }
